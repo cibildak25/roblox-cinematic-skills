@@ -1,0 +1,11 @@
+{
+  "name": "roblox-cinematic-skills",
+  "owner": { "name": "cibildak25" },
+  "plugins": [
+    {
+      "name": "roblox-cinematic-skills",
+      "source": "./",
+      "description": "Roblox cutscenes, rare-roll reveals and auras that look filmed, and Studio sync that never overwrites a teammate"
+    }
+  ]
+}
