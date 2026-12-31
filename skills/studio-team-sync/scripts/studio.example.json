@@ -1,0 +1,9 @@
+{
+  "studio": "My Game",
+  "root": "game",
+  "areas": {
+    "shared": "ReplicatedStorage/MyGame/Shared",
+    "client": "ReplicatedStorage/MyGame/Client",
+    "server": "ServerScriptService/MyGame"
+  }
+}
